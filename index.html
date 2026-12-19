@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="bafbcddd10">
+<script>
+// GitHub Pages lets phones and Telegram keep an old copy of this page for up to 10 min: compare the build mark
+// of the published page with ours and, if it is newer, reload once under a new address (gh_publish.ps1 sets the mark)
+(async () => { try {
+  const cur = document.querySelector('meta[name=build]').content;
+  const t = await (await fetch('index.html?nc=' + Date.now(), {cache: 'no-store'})).text();
+  const m = t.match(/<meta name="build" content="([^"]*)">/);
+  if (m && m[1] && m[1] !== cur && !sessionStorage.getItem('sb_rl_' + m[1])) { sessionStorage.setItem('sb_rl_' + m[1], 1); const sp = new URLSearchParams(location.search); sp.set('b', m[1]); location.replace(location.pathname + '?' + sp + location.hash); }
+} catch (e) {} })();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>S¢ℓιηѕ вrι¢кѕ — деталі LEGO</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--bg:var(--tg-theme-bg-color,#fff);--bg2:var(--tg-theme-secondary-bg-color,#f2f2f5);--ink:var(--tg-theme-text-color,#1b1b1f);--mute:var(--tg-theme-hint-color,#7a7a85);--acc:var(--tg-theme-button-color,#e3000b);--acct:var(--tg-theme-button-text-color,#fff);--line:rgba(127,127,127,.18)}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg2);color:var(--ink);font:15px/1.35 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 12px 8px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center}h1 small{font-weight:400;color:var(--mute);font-size:12px}
+input,select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+#q{width:100%}.row{display:flex;gap:6px;margin-top:6px}.row select{flex:1;min-width:0;padding:7px 6px;font-size:13px}
+main{padding:10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.card{background:var(--bg);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:4px}
+.ph img.fit{position:absolute;max-width:none;max-height:none;height:auto}.ph{position:relative;aspect-ratio:1;background:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}.ph img{max-width:92%;max-height:92%;object-fit:contain}.ph span{font-size:34px;opacity:.35}
+.nm{font-size:13px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
+.mt{font-size:12px;color:var(--mute);display:flex;align-items:center;gap:5px;flex-wrap:wrap}.sw{width:11px;height:11px;border-radius:3px;border:1px solid var(--line);display:inline-block}
+.pr{display:flex;align-items:baseline;gap:6px;margin-top:auto}.pr b{font-size:16px}.pr s{font-size:12px;color:var(--mute)}
+.add{display:flex;align-items:center;gap:6px}.add button{flex:1}
+button{font:inherit;border:0;border-radius:10px;padding:8px;background:var(--acc);color:var(--acct);font-weight:600;cursor:pointer}
+button.g{background:var(--bg2);color:var(--ink);font-weight:500}.qn{min-width:24px;text-align:center;font-weight:600}
+.hero{grid-column:1/-1;background:var(--bg);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}.hero b{font-size:17px}.hero small{color:var(--mute);font-size:13px}
+.sec{grid-column:1/-1;font-weight:700;font-size:16px;margin:6px 2px 0}
+#all{grid-column:1/-1;margin:4px 0 90px;padding:12px}h1 .home{cursor:pointer}
+#more{grid-column:1/-1;margin:4px 0 90px}.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);display:none;z-index:6}
+#bar button{width:100%;padding:12px}
+#cart{position:fixed;inset:0;background:var(--bg2);z-index:10;display:none;flex-direction:column}
+#cart .hd{background:var(--bg);padding:12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+#cl{flex:1;overflow:auto;padding:10px}.ci{background:var(--bg);border-radius:12px;padding:8px;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.ci .ph{width:56px;flex:none}.ci .tx{flex:1;min-width:0;font-size:13px}.ci .tx div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cart .ft{background:var(--bg);padding:12px 12px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#cart .ft p{margin:0 0 8px;font-size:13px;color:var(--mute)}#crumb{display:none;margin-top:6px;font-size:13px;align-items:center;gap:6px}#crumb span{flex:1;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#crumb button{padding:4px 10px;font-size:12px}
+#cats{position:fixed;inset:0;background:var(--bg);z-index:10;display:none;flex-direction:column}#cats .hd{padding:12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+#tree{flex:1;overflow:auto;padding:6px 12px 30px}#tree ul{list-style:none;margin:0;padding:0 0 0 16px}#tree>ul{padding:0}
+#tree li>div{display:flex;align-items:center;gap:4px;padding:7px 0;border-bottom:1px solid var(--line)}#tree .tg{width:22px;text-align:center;color:var(--mute);cursor:pointer;flex:none}
+#tree .nm2{flex:1;cursor:pointer}#tree .nm2 small{color:var(--mute)}#tree .sel>div .nm2{color:var(--acc);font-weight:700}#tree li.closed>ul{display:none}
+.card .ph,.card .nm{cursor:pointer}
+#lot{position:fixed;inset:0;background:var(--bg);z-index:11;display:none;flex-direction:column}#lot .hd{padding:12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+#lb{flex:1;overflow:auto;padding:12px 14px 30px}#lb .ph{max-width:420px;margin:0 auto 12px;border:1px solid var(--line)}#lb h2{font-size:18px;margin:0 0 8px}
+#lb table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 12px}#lb td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}#lb td:first-child{color:var(--mute);width:38%}
+#lb .pr b{font-size:22px}#lb .add{margin:10px 0}#lb .add button{padding:12px}#lb a{color:var(--acc);font-size:14px}
+#lb .note{background:#fff6d6;color:#5a4500;border-radius:10px;padding:9px 11px;font-size:14px;margin:6px 0 4px}#lb h3{font-size:14px;margin:14px 0 0;color:var(--mute);font-weight:600}#lb td.id{font-family:ui-monospace,Consolas,monospace;word-break:break-word;user-select:all}
+.card .nt{font-size:11px;color:#8a6d00}
+#send{width:100%;padding:12px}#cart textarea{width:100%;height:120px;font:12px monospace;margin-bottom:8px;display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="home" id="home" title="На початкову сторінку">S¢ℓιηѕ вrι¢кѕ</span> <small id="upd"></small></h1>
+  <input id="q" type="search" placeholder="Назва або номер деталі / набору" autocomplete="off">
+  <div class="row">
+    <button class="g" id="catb" style="flex:1;padding:7px 6px;font-size:13px">☰ Категорії</button>
+    <select id="fc"><option value="">Усі кольори</option></select>
+    <select id="fs"><option value="">Будь-який стан</option><option value="n">Новий</option><option value="un">Б/в як новий</option><option value="ug">Б/в гарний</option><option value="ua">Б/в задовільний</option></select>
+    <select id="so"><option value="">Сортування</option><option value="z">Популярні</option><option value="pa">Дешевші</option><option value="pd">Дорожчі</option><option value="q">Більше в наявності</option></select>
+  </div>
+  <div id="crumb"></div>
+</header>
+<div id="cats"><div class="hd"><b>Категорії</b><button class="g" id="catx">Закрити</button></div><div id="tree"></div></div>
+<main id="g"><div class="empty">Завантаження каталогу…</div></main>
+<div id="bar"><button id="bo">Кошик</button></div>
+<div id="lot"><div class="hd"><b>Картка товару</b><button class="g" id="lx">Закрити</button></div><div id="lb"></div></div>
+<div id="cart">
+  <div class="hd"><b>Кошик</b><button class="g" id="cx">Закрити</button></div>
+  <div id="cl"></div>
+  <div class="ft">
+    <p id="ct"></p>
+    <p>Надішліть заявку — продавець перевірить наявність і напише вам щодо оплати й доставки (Нова пошта / Укрпошта).</p>
+    <textarea id="txt" readonly></textarea>
+    <button id="send">Надіслати заявку</button>
+  </div>
+</div>
+<script>
+// opened from the bot's keyboard button initData is empty, so Telegram is recognised by its platform
+const TG = window.Telegram && Telegram.WebApp && Telegram.WebApp.platform && Telegram.WebApp.platform !== 'unknown' ? Telegram.WebApp : null;
+if (TG) { TG.ready(); TG.expand(); }
+const BOT = 'SclinsBricks_bot';
+const CON = {n:'Новий',un:'Б/в як новий',ug:'Б/в гарний',ua:'Б/в задовільний'};
+const TYPE = {p:'Деталь',m:'Мініфігурка',s:'Набір',i:'Інструкція',b:'Мінізбірка',t:'Наліпка',k:'Упаковка'};
+const ICON = {p:'🧱',m:'🧑',s:'📦',i:'📘',b:'🔧',t:'🏷️',k:'📦'};
+let ALL = [], VIEW = [], shown = 0; const PAGE = 60;
+let cart = {}; try { cart = JSON.parse(localStorage.getItem('sb_cart') || '{}'); } catch (e) {}
+// sync with the bot's request (2026-12-14): the bot's keyboard button opens ?v=<hash>&c=<lot base36>.<qty>_...;
+// EXTRA = lots of the request that the catalog does not show (new since the export) - kept and sent back unchanged;
+// DIRTY = the cart was changed here and not yet saved to the bot
+let EXTRA = {}; try { EXTRA = JSON.parse(localStorage.getItem('sb_extra') || '{}'); } catch (e) {}
+let DIRTY = localStorage.getItem('sb_dirty') === '1', SYNC_NOTE = '';
+const byLot = {};
+const $ = id => document.getElementById(id);
+const money = v => v.toLocaleString('uk-UA', {minimumFractionDigits: v < 100 ? 2 : 0, maximumFractionDigits: 2}) + ' ₴';
+const img = s => !s ? '' : s.startsWith('B:') ? 'https://img.bricklink.com/ItemImage/' + s.slice(2) : s.startsWith('O:') ? 'https://img.brickowl.com/files/image_cache/larger/' + s.slice(2) : s;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function save() { try { localStorage.setItem('sb_cart', JSON.stringify(cart)); localStorage.setItem('sb_extra', JSON.stringify(EXTRA)); localStorage.setItem('sb_dirty', DIRTY ? '1' : '0'); } catch (e) {} bar(); }
+function applyBot() {
+  const sp = new URLSearchParams(location.search), bv = sp.get('v');
+  if (!TG || !bv || bv === localStorage.getItem('sb_bv')) return;
+  const bc = {}; (sp.get('c') || '').split('_').filter(Boolean).forEach(t => { const [a, q] = t.split('.'); const l = String(parseInt(a, 36)); if (+q > 0) bc[l] = +q; });
+  if (DIRTY && Object.keys(cart).length) { for (const l in EXTRA) cart[l] = Math.max(cart[l] || 0, EXTRA[l]); for (const l in bc) cart[l] = Math.max(cart[l] || 0, bc[l]); SYNC_NOTE = 'Кошик об\'єднано із заявкою бота — збережіть, щоб бот побачив зміни.'; }
+  else { cart = bc; DIRTY = false; }
+  EXTRA = {}; for (const l in cart) if (!byLot[l]) { EXTRA[l] = cart[l]; delete cart[l]; }
+  try { localStorage.setItem('sb_bv', bv); } catch (e) {}
+}
+function fitAttr(x) { if (!x.f) return ''; const [w, l, t] = x.f.split(','); return ` class="fit" style="width:${w}%;left:${l}%;top:${t}%"`; }
+function ph(x) { const u = img(x.i); return `<div class="ph">${u ? `<img loading="lazy" src="${u}" alt=""${fitAttr(x)} onerror="this.outerHTML='<span>${ICON[x.t]||'🧱'}</span>'">` : `<span>${ICON[x.t]||'🧱'}</span>`}</div>`; }
+function card(x) {
+  const n = cart[x.l] || 0;
+  return `<div class="card" data-l="${x.l}">${ph(x)}<div class="nm">${esc(x.n)}</div>
+  <div class="mt">${x.h ? `<i class="sw" style="background:#${x.h}"></i>` : ''}${esc(x.c || TYPE[x.t] || '')}${x.d ? ' · ' + esc(x.d) : ''}</div>
+  <div class="mt">${CON[x.s] || ''} · є ${x.q} шт</div>${x.r ? `<div class="nt" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">📝 ${esc(x.r)}</div>` : ''}
+  <div class="pr"><b>${money(x.p)}</b>${x.o > x.p ? `<s>${money(x.o)}</s>` : ''}</div>
+  <div class="add">${n ? `<button class="g" data-a="-">−</button><span class="qn">${n}</span><button class="g" data-a="+">+</button>` : `<button data-a="+">У кошик</button>`}</div></div>`;
+}
+function filter() {
+  const q = $('q').value.trim().toLowerCase(), c = $('fc').value, s = $('fs').value, so = $('so').value;
+  const words = q.split(/\s+/).filter(Boolean);
+  VIEW = ALL.filter(x => (!CAT || x._g === CAT || x._g.startsWith(CAT + ' > ')) && (!c || x.c === c) && (!s || x.s === s) && words.every(w => x._k.includes(w)));
+  if (q && !so) {
+    const sc = x => { const n = x.n.toLowerCase(); return (x.d === q || String(x.l) === q ? 8 : 0) + (n === q ? 6 : n.startsWith(q + ' ') ? 4 : n.startsWith(q) ? 3 : n.includes(q) ? 2 : 0) + (x.d.split(/\s+/).includes(q) ? 3 : 0); };
+    VIEW.forEach(x => x._s = sc(x)); VIEW.sort((a, b) => b._s - a._s || a._r - b._r);
+  }
+  if (so === 'pa') VIEW.sort((a, b) => a.p - b.p); else if (so === 'pd') VIEW.sort((a, b) => b.p - a.p); else if (so === 'q') VIEW.sort((a, b) => b.q - a.q);
+  else if (so === 'z') VIEW.sort((a, b) => (b.z || 0) - (a.z || 0) || a.p - b.p);
+  IS_HOME = HOME && !q && !CAT && !c && !s && !so;
+  if (IS_HOME) VIEW = homeList();
+  shown = 0; $('g').innerHTML = ''; more();
+}
+// ---- початкова сторінка: найпопулярніші лоти за продажами всіх магазинів України (поле z), по одному на деталь+колір ----
+// розділи: мініфігурки, набори, деталі (кожен — свій рейтинг; розділ без даних не показується)
+let HOME = true, IS_HOME = false;
+const HOME_SEC = [['m', '🧑 Мініфігурки', 12], ['s', '📦 Набори', 12], ['p', '🧱 Деталі', 48]];
+function homeList() {
+  const out = [];
+  HOME_SEC.forEach(([t, title, n]) => {
+    const best = {};
+    ALL.filter(x => x.z && x.t === t).forEach(x => { const k = x.b + '|' + x.c; const o = best[k]; if (!o || x.p < o.p) best[k] = x; });
+    const list = Object.values(best).sort((a, b) => b.z - a.z || a.p - b.p).slice(0, n);
+    if (list.length) out.push({sec: title}, ...list);
+  });
+  return out;
+}
+function more() {
+  const g = $('g'); const old = $('more'); if (old) old.remove();
+  if (IS_HOME) {
+    g.innerHTML = `<div class="hero"><b>🔥 Популярне</b><small>Скористайтеся пошуком або категоріями, щоб побачити все.</small></div>`
+      + VIEW.map(x => x.sec ? `<div class="sec">${x.sec}</div>` : card(x)).join('') + `<button class="g" id="all">Увесь каталог (${ALL.length})</button>`;
+    return;
+  }
+  if (!VIEW.length) { g.innerHTML = '<div class="empty">Нічого не знайдено. Спробуйте номер деталі (напр. 3001) або іншу назву англійською.</div>'; return; }
+  g.insertAdjacentHTML('beforeend', VIEW.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE;
+  if (shown < VIEW.length) g.insertAdjacentHTML('beforeend', `<button class="g" id="more">Показати ще (${VIEW.length - shown})</button>`);
+}
+function refresh(l) { const el = document.querySelector(`.card[data-l="${l}"]`); if (el) el.outerHTML = card(byLot[l]); if ($('lot').style.display === 'flex' && LOT == l) drawLot(); }
+// ---- картка лота: фото, усі дані, кошик, посилання на лот у магазині BrickOwl; адреса #lot=<номер> відкриває її одразу ----
+let LOT = null;
+function drawLot() {
+  const x = byLot[LOT]; if (!x) return; const n = cart[x.l] || 0;
+  const rows = [['Тип', TYPE[x.t]], ['Колір', x.c ? `${x.h ? `<i class="sw" style="background:#${x.h}"></i> ` : ''}${esc(x.c)}` : ''],
+    ['Стан', CON[x.s]], ['У наявності', x.q + ' шт'], ['Категорія', esc(x._g)], ['Лот', x.l]].filter(r => r[1]);
+  const ids = [[x.t === 'p' ? 'Номер деталі' : x.t === 's' || x.t === 'i' ? 'Номер набору' : 'Номер', esc(x.ds || x.d)], ['Елемент LEGO', esc(x.e || '')],
+    ['BrickLink', esc(x.k || '')], ['BrickOwl ID', esc(x.b || '')]].filter(r => r[1]);
+  $('lb').innerHTML = `${ph(x)}<h2>${esc(x.n)}</h2><div class="pr"><b>${money(x.p)}</b>${x.o > x.p ? `<s>${money(x.o)}</s> <span class="mt">−${Math.round((1 - x.p / x.o) * 100)}%</span>` : ''}</div>
+    <div class="add" data-l="${x.l}">${n ? `<button class="g" data-a="-">−</button><span class="qn">${n}</span><button class="g" data-a="+">+</button>` : `<button data-a="+">У кошик</button>`}</div>
+    ${x.r ? `<div class="note">📝 ${esc(x.r)}</div>` : ''}
+    <table>${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
+    ${ids.length ? `<h3>Ідентифікаційні номери</h3><table>${ids.map(r => `<tr><td>${r[0]}</td><td class="id">${r[1]}</td></tr>`).join('')}</table>` : ''}
+    ${x.u ? `<a href="https://sclinsbriks.brickowl.com/store/${esc(x.u)}" data-ext="1">Відкрити цей лот у магазині BrickOwl ↗</a>` : ''}`;
+}
+function openLot(l) { if (!byLot[l]) return; LOT = l; drawLot(); $('lot').style.display = 'flex'; $('lb').scrollTop = 0; history.replaceState(null, '', '#lot=' + l); if (TG && TG.BackButton) TG.BackButton.show(); }
+function closeLot() { $('lot').style.display = 'none'; LOT = null; history.replaceState(null, '', location.pathname + location.search); if (TG && TG.BackButton) TG.BackButton.hide(); }
+if (TG && TG.BackButton) TG.BackButton.onClick(closeLot);
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-ext]'); if (a && TG && TG.openLink) { e.preventDefault(); TG.openLink(a.href); return; }
+  const p = e.target.closest('.card .ph, .card .nm'); if (p) openLot(p.closest('.card').dataset.l);
+  if (e.target.closest('#home')) { HOME = true; $('q').value = ''; $('fc').value = ''; $('fs').value = ''; $('so').value = ''; setCat(''); window.scrollTo(0, 0); }
+});
+function change(l, d) { const x = byLot[l]; if (!x) return; let n = (cart[l] || 0) + d; n = Math.max(0, Math.min(x.q, n)); if (n) cart[l] = n; else delete cart[l]; DIRTY = true; save(); refresh(l); if ($('cart').style.display === 'flex') drawCart(); if (TG && TG.HapticFeedback) TG.HapticFeedback.selectionChanged(); }
+function totals() { let pcs = 0, sum = 0, lots = 0; for (const l in cart) { const x = byLot[l]; if (!x) continue; lots++; pcs += cart[l]; sum += cart[l] * x.p; } return {lots, pcs, sum}; }
+function bar() { const t = totals(); $('bar').style.display = t.lots || (TG && DIRTY) || Object.keys(EXTRA).length ? 'block' : 'none'; $('bo').textContent = `Кошик: ${t.pcs} шт · ${money(t.sum)}`; }
+function drawCart() {
+  const t = totals();
+  $('cl').innerHTML = Object.keys(cart).map(l => byLot[l]).filter(Boolean).map(x => `<div class="ci">${ph(x)}<div class="tx"><div><b>${esc(x.n)}</b></div><div class="mt">${esc(x.c || TYPE[x.t])} · ${CON[x.s] || ''}</div><div>${money(x.p)} × ${cart[x.l]} = <b>${money(x.p * cart[x.l])}</b></div></div><div class="add" data-l="${x.l}" style="flex:none"><button class="g" data-a="-">−</button><span class="qn">${cart[x.l]}</span><button class="g" data-a="+">+</button></div></div>`).join('') || '<div class="empty">Кошик порожній</div>';
+  const nx = Object.keys(EXTRA).length;
+  $('ct').innerHTML = `<b>${t.lots} позицій, ${t.pcs} шт, ${money(t.sum)}</b> без доставки` + (nx ? `<br>Ще ${nx} поз. із заявки бота поки не показано на вітрині — вони збережуться.` : '') + (SYNC_NOTE ? `<br>${SYNC_NOTE}` : '') + (TG && DIRTY ? '<br>⚠️ Є незбережені зміни.' : '');
+}
+function orderText() { return Object.keys(cart).filter(l => byLot[l]).map(l => { const x = byLot[l]; return `${l} x${cart[l]} | ${x.n}${x.c ? ', ' + x.c : ''} | ${CON[x.s] || ''} | ${x.p}`; }).join('\n'); }
+// ---- категорії (як у BrickOwl: LEGO Parts > Technic > Axle) ----
+const TOP = {m:'LEGO Minifigures', s:'LEGO Sets', t:'LEGO Stickers', i:'LEGO Instructions', k:'LEGO Packaging', b:'LEGO Minibuilds'};
+const TOP_ORDER = ['LEGO Parts', 'LEGO Minifigures', 'LEGO Sets', 'LEGO Stickers', 'LEGO Instructions', 'LEGO Packaging', 'LEGO Minibuilds'];
+let CAT = '', TREE = null;
+function buildTree() {
+  const root = {k: {}, n: 0};
+  ALL.forEach(x => { let node = root; let path = ''; x._g.split(' > ').forEach(p => { path = path ? path + ' > ' + p : p; node = node.k[p] = node.k[p] || {k: {}, n: 0, p: path}; node.n++; }); });
+  return root;
+}
+function treeHtml(node, top) {
+  let keys = Object.keys(node.k);
+  keys.sort(top ? (a, b) => TOP_ORDER.indexOf(a) - TOP_ORDER.indexOf(b) : (a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+  return '<ul>' + keys.map(k => { const ch = node.k[k]; const has = Object.keys(ch.k).length > 0; const open = CAT && (CAT === ch.p || CAT.startsWith(ch.p + ' > '));
+    return `<li class="${has && !open ? 'closed' : ''}${CAT === ch.p ? ' sel' : ''}"><div><span class="tg">${has ? (open ? '▾' : '▸') : ''}</span><span class="nm2" data-p="${esc(ch.p)}">${esc(k)} <small>(${ch.n})</small></span></div>${has ? treeHtml(ch, false) : ''}</li>`; }).join('') + '</ul>';
+}
+function drawTree() { $('tree').innerHTML = `<div style="padding:8px 0"><span class="nm2" data-p="" style="cursor:pointer">${CAT ? 'Усі товари' : '<b>Усі товари</b>'} <small>(${ALL.length})</small></span></div>` + treeHtml(TREE, true); }
+function setCat(p) { CAT = p; const cr = $('crumb'); if (p) { cr.style.display = 'flex'; cr.innerHTML = `<span>📂 ${esc(p)}</span><button class="g" id="catclr">✕</button>`; } else cr.style.display = 'none'; $('catb').textContent = p ? '☰ ' + p.split(' > ').pop() : '☰ Категорії'; filter(); }
+// гармошка: відкриття гілки згортає сусідні гілки (разом з усім, що в них відкрито)
+function closeNode(li) { li.querySelectorAll('li').forEach(c => { if (c.querySelector('ul')) { c.classList.add('closed'); c.querySelector('.tg').textContent = '▸'; } }); if (li.querySelector('ul')) { li.classList.add('closed'); li.querySelector('.tg').textContent = '▸'; } }
+function toggleNode(li) {
+  if (!li.classList.contains('closed')) { closeNode(li); return; }
+  [...li.parentElement.children].forEach(s => { if (s !== li) closeNode(s); });
+  li.classList.remove('closed'); li.querySelector('.tg').textContent = '▾';
+}
+$('tree').addEventListener('click', e => {
+  const tg = e.target.closest('.tg'); if (tg) { const li = tg.closest('li'); if (li.querySelector('ul')) toggleNode(li); return; }
+  const nm = e.target.closest('.nm2'); if (nm) { setCat(nm.dataset.p); $('cats').style.display = 'none'; window.scrollTo(0, 0); }
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'catb') { drawTree(); $('cats').style.display = 'flex'; return; }
+  if (b.id === 'catx') { $('cats').style.display = 'none'; return; }
+  if (b.id === 'catclr') { setCat(''); return; }
+  if (b.id === 'more') return more();
+  if (b.id === 'all') { HOME = false; filter(); window.scrollTo(0, 0); return; }
+  if (b.id === 'bo') { drawCart(); $('cart').style.display = 'flex'; return; }
+  if (b.id === 'lx') return closeLot();
+  if (b.id === 'cx') { $('cart').style.display = 'none'; return; }
+  if (b.id === 'send') {
+    const items = Object.keys(cart).filter(l => byLot[l]).map(l => [Number(l), cart[l]]);
+    // Telegram (keyboard button): the whole cart goes back and the bot's request becomes equal to it (an empty cart too)
+    if (TG && TG.sendData && !TG.initDataUnsafe?.query_id) { try { const all = items.concat(Object.keys(EXTRA).map(l => [Number(l), EXTRA[l]])); DIRTY = false; SYNC_NOTE = ''; save(); TG.sendData(JSON.stringify({v: 2, items: all})); return; } catch (err) { DIRTY = true; save(); } }
+    if (!items.length) return;
+    const ta = $('txt'); ta.value = orderText(); ta.style.display = 'block'; ta.select();
+    try { navigator.clipboard.writeText('Заявка з вітрини:\n' + ta.value); } catch (err) {}
+    b.textContent = 'Список скопійовано — вставте його в чат з ботом';
+    setTimeout(() => window.open('https://t.me/' + BOT, '_blank'), 600);
+    return;
+  }
+  const holder = b.closest('[data-l]'); if (holder && b.dataset.a) change(holder.dataset.l, b.dataset.a === '+' ? 1 : -1);
+});
+let tm; ['q'].forEach(id => $(id).addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(filter, 250); }));
+['fc', 'fs', 'so'].forEach(id => $(id).addEventListener('change', filter));
+fetch('catalog.json', {cache: 'no-cache'}).then(r => r.json()).then(j => {
+  ALL = j.items; $('upd').textContent = 'оновлено ' + j.updated;
+  const cols = {};
+  ALL.forEach((x, i) => { x._r = i; x._g = x.t === 'p' ? 'LEGO Parts > ' + (x.g || 'Other') : (TOP[x.t] || 'LEGO Other') + (x.g ? ' > ' + x.g : ''); x._k = (x.n + ' ' + x.d + ' ' + (x.ds || '') + ' ' + (x.e || '') + ' ' + (x.k || '') + ' ' + x.c + ' ' + x.l + ' ' + x._g).toLowerCase(); byLot[x.l] = x; if (x.c) cols[x.c] = (cols[x.c] || 0) + 1; });
+  applyBot();
+  for (const l in cart) { if (!byLot[l]) delete cart[l]; else cart[l] = Math.min(cart[l], byLot[l].q); }
+  if (TG) { $('send').textContent = '💾 Зберегти в заявку бота';document.querySelector('#cart .ft p:nth-of-type(2)').textContent = 'Кошик вітрини — це ваша «🛒 Моя заявка» в боті. Збережіть зміни, а надіслати продавцю можна в боті кнопкою «📨 Надіслати продавцю».'; }
+  $('fc').insertAdjacentHTML('beforeend', Object.keys(cols).sort((a, b) => cols[b] - cols[a]).map(c => `<option>${esc(c)}</option>`).join(''));
+  TREE = buildTree(); save(); filter();
+  const m = location.hash.match(/^#lot=(\d+)/); if (m) openLot(m[1]);
+}).catch(() => { $('g').innerHTML = '<div class="empty">Не вдалося завантажити каталог. Спробуйте пізніше.</div>'; });
+</script>
+</body>
+</html>
